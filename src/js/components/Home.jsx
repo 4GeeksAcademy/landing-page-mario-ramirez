@@ -3,24 +3,28 @@ import React from "react";
 //include images into your bundle
 import rigoImage from "../../img/rigo-baby.jpg";
 
+import { Navbar } from "./Navbar";
+import { Welcome } from "./Welcome";
+import { Cards } from "./cards";
+import { Footer } from "./footer";
+
 //create your first component
 const Home = () => {
 	return (
 		<div className="text-center">
-            
-
-			<h1 className="text-center mt-5">Hello Rigo!</h1>
-			<p>
-				<img src={rigoImage} />
-			</p>
-			<a href="#" className="btn btn-success">
-				If you see this green button... bootstrap is working...
-			</a>
-			<p>
-				Made by{" "}
-				<a href="http://www.4geeksacademy.com">4Geeks Academy</a>, with
-				love!
-			</p>
+			<div className="d-flex row justify-content-between">
+				<Navbar />
+			</div>
+			<div className="d-flex row justify-content-center">
+				<Welcome />
+				<div className="d-flex justify-content-center">
+					<Cards />
+					<Cards />
+					<Cards />
+					<Cards />
+				</div>
+			</div>
+			<Footer />
 		</div>
 	);
 };
