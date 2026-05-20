@@ -15,16 +15,18 @@ const Home = () => {
 			<div className="d-flex row justify-content-between">
 				<Navbar />
 			</div>
-			<div className="d-flex row justify-content-center">
+			<div className="row">
 				<Welcome />
-				<div className="d-flex justify-content-center">
+				<div className="d-flex justify-content-center row">
 					<Cards />
 					<Cards />
 					<Cards />
 					<Cards />
 				</div>
 			</div>
-			<Footer />
+			<div className="d-flex align-items-end">
+				<Footer />
+			</div>
 		</div>
 	);
 };
